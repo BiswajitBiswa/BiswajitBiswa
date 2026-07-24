@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/BiswajitBiswa/BiswajitBiswa/main/assets/banner.png" width="100%" alt="Ideator Labs">
+
 # Biswajit Tripathy
 
 **AI & data engineer** — I build large-scale AI and data platforms, and experiment with AI product ideas on the side under [Ideator Labs](https://github.com/ideatorlabs).
