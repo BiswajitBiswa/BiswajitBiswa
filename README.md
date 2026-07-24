@@ -2,27 +2,29 @@
 
 # Biswajit Tripathy
 
-**AI & data engineer** — I build large-scale AI and data platforms, and experiment with AI product ideas on the side under [Ideator Labs](https://github.com/ideatorlabs).
+**Staff Software Engineer** — I design and build scalable, production-grade enterprise systems across B2B SaaS and B2C platforms.
 
-The through-line in everything I build:
+Over my career I've worked across the entire stack — backend, frontend, DevOps, and distributed architecture — delivering reliable systems that operate at scale. My focus is architecting resilient systems, improving scalability, and solving hard engineering problems in high-growth environments. As a Staff Engineer I've scaled critical applications, guided engineering teams, and driven the technical decisions that shape both product performance and long-term architecture.
 
-> Measure the system honestly, then automate what the measurements expose.
+Deeply interested in **AI, distributed systems, and next-generation computing** — and always exploring what's next.
 
-## 🔭 What I'm building
+## 🧱 What I work with
 
-- **[Ideator Labs](https://ideatorlabs.github.io)** — an early-stage studio for AI advisory + tooling experiments. Includes a [live "profit-leak" estimator](https://ideatorlabs.github.io) I built to make the ideas concrete.
-- **LeadHive** — a growth-tooling experiment for service businesses: intent signals → reasoning → agents.
-- **Reflex** — an experiment in autonomous data pipelines: declare the outcome; the pipeline plans, runs, and self-heals.
+`System design & distributed architecture` · `Cloud platforms (AWS)` · `Data engineering` · `Modern web`
 
-## 🧪 Open source & research
+`Python` · `TypeScript` · `Kotlin` · `Next.js` · `FastAPI` · `Kafka` · `Temporal` · `Postgres` · `Milvus` · `Kubernetes` · `Terraform` · `LLM agents & MCP` · `RAG & vector search`
 
-- **[CORTEX](https://github.com/ideatorlabs/cortex)** — composable orchestration for LLM agents, tools & agent-to-agent exchange
+## 🧪 Building on the side — [Ideator Labs](https://ideatorlabs.github.io)
+
+An early-stage AI studio where I experiment with advisory tooling and product ideas, in the open:
+
+- **[Ideator Labs](https://ideatorlabs.github.io)** — AI advisory experiments, incl. a [live "profit-leak" estimator](https://ideatorlabs.github.io) built to make the ideas concrete
+- **LeadHive** — a growth-tooling experiment for service businesses: intent signals → reasoning → agents
+- **Reflex** — an experiment in autonomous data pipelines: declare the outcome; the pipeline plans, runs, and self-heals
+- **[CORTEX](https://github.com/ideatorlabs/cortex)** — open-source composable orchestration for LLM agents & tools
 - **[YAMCP](https://github.com/ideatorlabs/cortex/tree/main/yamcp)** — multi-transport Model Context Protocol tool server (HTTP / WS / CLI)
-- **Brain** — context-aware AI memory: project classification, privacy tiers, persistent retrieval
 
-## 🛠 Toolbox
-
-`Python` `TypeScript` `Kotlin` · `LLM agents & MCP` `RAG & vector search` `Temporal` `Kafka` `Postgres` `Milvus` · `AWS` `Kubernetes` `Terraform` · `Next.js` `FastAPI`
+## 📊 Activity
 
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=BiswajitBiswa&show_icons=true&theme=dark&bg_color=050506&title_color=E7C878&icon_color=E7C878&text_color=9BA0AC&hide_border=true" height="160" alt="GitHub stats">
